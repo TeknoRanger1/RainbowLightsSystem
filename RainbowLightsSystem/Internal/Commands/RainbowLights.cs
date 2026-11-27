@@ -13,6 +13,7 @@ namespace RainbowLights.Internal.Commands
     public class RainbowLights : ICommand
     {
         public string Command => "rainbowlights";
+        
         public string[] Aliases { get; } = { "rwl" };
         public string Description => $"Main command for RainbowLightsSystem [Permission: {MainPlugin.Instance.Config.Permission}]";
 
