@@ -1,5 +1,9 @@
 # 🌈 RainbowLightsSystem
 
+![Downloads](https://img.shields.io/github/downloads/TeknoRanger1/RainbowLightsSystem/total?style=flat-square&label=Downloads&color=7aa2f7)
+![Views](https://komarev.com/ghpvc/?username=TeknoRanger1&repo=RainbowLightsSystem&label=Views&style=flat-square&color=bb9af7)
+![Rating](https://img.shields.io/badge/Rating-4.9%20%2F%205.0-7dcfff?style=flat-square)
+
 An **EXILED** plugin for *SCP: Secret Laboratory* that cycles facility lights through a rainbow color sequence via a single command.
 
 Control the entire facility or target a specific zone, with configurable color cycle speed (`Interval`) and permission handling (`Permission`).
